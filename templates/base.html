@@ -275,6 +275,7 @@
     function closeAlerts () {
       window.setTimeout(function () {
         let messages = document.getElementById("msg");
+        if (!messages) return;
         let alert = new bootstrap.Alert(messages);
         alert.close();
       }, 3000);
